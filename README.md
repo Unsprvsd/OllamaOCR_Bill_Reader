@@ -1,0 +1,1 @@
+# OllamaOCR_Bill_Reader
